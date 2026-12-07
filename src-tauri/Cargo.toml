@@ -6,9 +6,14 @@ members = [
   "reminder-core",
   "rencal-config",
 ]
+exclude = ["patches/caldir-core"]
 
 [workspace.dependencies]
 caldir-core = "0.17.7"
+
+# Local copy of caldir-core that hides provider console windows on Windows.
+[patch.crates-io]
+caldir-core = { path = "patches/caldir-core" }
 
 [workspace.metadata.caldir]
 provider-tag = "v0.14.12"

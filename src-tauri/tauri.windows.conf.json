@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "resources": [
+      "providers/caldir-provider-google.exe",
+      "providers/caldir-provider-icloud.exe",
+      "providers/caldir-provider-outlook.exe",
+      "providers/caldir-provider-caldav.exe",
+      "providers/caldir-provider-webcal.exe",
+      "icons/128x128.png"
+    ]
+  }
+}
